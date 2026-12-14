@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Valid records with unique Order IDs, valid dates and positive prices",483 clean records; unique IDs and valid dates and prices,PASS,Final cleaned dataset inspection
+T02,Missing or empty input,Missing required values should be detected,0 missing values in required fields,PASS,7 missing-price records identified and removed
+T03,Constraint violation,Invalid dates and non-positive prices should be detected,10 invalid dates and 0 invalid prices removed,PASS,10 invalid-date records identified and removed; final prices checked

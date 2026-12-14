@@ -1,0 +1,5 @@
+Issue,Records_Found,Action_Taken,Status
+Duplicate Order IDs,25,Kept first occurrence and removed duplicates,Cleaned
+Invalid Dates,10,Removed invalid date records,Cleaned
+Missing Prices,7,Removed records with missing prices,Cleaned
+Invalid Prices,0,Removed zero or negative prices,Checked

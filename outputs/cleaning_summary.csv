@@ -1,0 +1,7 @@
+Metric,Count
+Original Records,525
+Duplicate Order IDs Removed,25
+Invalid Dates Removed,10
+Missing Prices Removed,7
+Invalid Prices Removed,0
+Final Cleaned Records,483
